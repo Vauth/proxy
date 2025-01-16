@@ -3,6 +3,11 @@ Proxy Scrapper + Checker (updates every 20 minutes).
 
 <br>
 
+### ⚠️ Attention :
+Disabled the updater due to github order policy.
+
+<br>
+
 ### 🔎 Subscription URL:
 ```html
 https://github.com/Vauth/proxy/raw/main/proxy.txt
